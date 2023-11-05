@@ -1,0 +1,7 @@
+In the lab, we started by learning about the concept of a shell, which is a program that provides the services of an operating system to the user and other programs. We specifically looked at Bash, which is the default shell for most varieties of Linux. We learned that every bash script starts with a "shebang" and the path to the shell that we want the script to use. It is also important to include comments in the script to indicate its purpose.
+
+Next, we went through a hands-on exercise where we created and ran a simple bash script. We also had to take a given bash script from a provided link and make it runnable. This exercise allowed us to practice adapting and running bash scripts.
+
+After that, we moved on to another scripting language called Python. We learned about a text encoding system called pig Latin and created a Python script to translate text into pig Latin. We also learned that Python is not the default in the Kali distribution of Linux, so we had to specify the use of Python to execute our script.
+
+Overall, this assignment was a great opportunity to gain practical experience in scripting using different languages in the Linux operating system. It helped me understand the importance of shells, the structure of bash scripts, and how to execute scripts using different languages. By working on these exercises, I feel more comfortable and confident in utilizing scripting languages in Linux.
